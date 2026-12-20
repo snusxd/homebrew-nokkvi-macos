@@ -1,9 +1,9 @@
 cask "nokkvi-macos" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.36.1-macos.2"
-  sha256 arm:   "c4b3a9d380525961752cce5bc723a204fcca02c74680841ba4d5b965e34844b8",
-         intel: "4ffe214666ab81fafc57bc6a3992849a6792e2d62cf6c263c0be89ae6a57e87a"
+  version "0.36.1-macos.3"
+  sha256 arm:   "b029e9de1f64c39cb2b7a49cba80b27d989f2cfc4387c75a45d443a846a4fabf",
+         intel: "9640fec9e41fafe82c118f23cc1304dcd6f1bfddd65b156d9ce28c117899755d"
 
   url "https://github.com/snusxd/nokkvi-macos/releases/download/v#{version}/nokkvi-v#{version}-#{arch}-apple-darwin.zip"
   name "Nokkvi"
